@@ -2,8 +2,6 @@
 
 Protótipo da rotina da família. A criança vê o dia um passo de cada vez. Quem cuida confirma, acompanha a semana e combina a mesada.
 
-É a versão web do hackathon, com as duas telas no mesmo app: computador e celular. Os dados ficam neste navegador.
-
 ## Como rodar
 
 ```bash
